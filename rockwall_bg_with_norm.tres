@@ -1,0 +1,11 @@
+[gd_resource type="CanvasTexture" load_steps=4 format=4 uid="uid://141tlbiyra31"]
+
+[ext_resource type="Texture2D" uid="uid://deybh3phjx7ef" path="res://rockwall_bg.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://igs31o0tlkqj" path="res://rockwall_bg_n.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://okgnhpiwyrng" path="res://rockwall_bg_s.png" id="3"]
+
+[resource]
+diffuse_texture = ExtResource("1")
+normal_texture = ExtResource("2")
+specular_texture = ExtResource("3")
+specular_shininess = 0.5

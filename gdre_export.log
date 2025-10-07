@@ -1,0 +1,36 @@
+GDRE Tools v1.0.2
+Fedora Linux 42 (Workstation Edition), Mesa Intel(R) Graphics (RPL-U), opengl3
+Opening file: ~/Downloads/index/index.pck
+Loaded 44 imported files
+Detected Engine Version: 4.3.0
+Detected Bytecode Revision: 4.3.0-stable (77af6ca)
+Verified 93 files, no errors detected!
+Extracted 93 files, no errors detected!
+Saved project config.
+
+
+********************************EXPORT REPORT********************************
+
+Totals:                                 
+Decompiled scripts:                     8
+Failed scripts:                         0
+Imported resources for export session:  44
+Successfully converted:                 44
+Lossy:                                  2
+Rewrote metadata:                       25
+Non-importable conversions:             0
+Not converted:                          0
+Failed conversions:                     0
+-------------
+
+
+
+------------------------------------------------------------------------------------
+
+Use Godot editor version 4.3.0 to edit the project.
+Note: the project may be using a custom version of Godot. Detection for this has not been implemented yet.
+If you find that you have many non-import errors upon opening the project 
+(i.e. scripts or shaders have many errors), use the original game's binary as the export template.
+
+*******************************************************************************
+

@@ -1,0 +1,8 @@
+[gd_resource type="ShaderMaterial" load_steps=2 format=4 uid="uid://dun5ce2ggonrk"]
+
+[ext_resource type="Shader" path="res://blur.gdshader" id="1"]
+
+[resource]
+render_priority = 0
+next_pass = null
+shader = ExtResource("1")

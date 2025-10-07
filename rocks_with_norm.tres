@@ -1,0 +1,10 @@
+[gd_resource type="CanvasTexture" load_steps=4 format=4 uid="uid://mk286wpkdijt"]
+
+[ext_resource type="Texture2D" uid="uid://cf0lhv6lunmel" path="res://rocks.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://d1hjhx8o6yck2" path="res://rocks_n.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://cwelghrnlv4gs" path="res://rocks_s.png" id="3"]
+
+[resource]
+diffuse_texture = ExtResource("1")
+normal_texture = ExtResource("2")
+specular_texture = ExtResource("3")
