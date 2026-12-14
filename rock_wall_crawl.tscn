@@ -1,6 +1,6 @@
 [gd_scene load_steps=4 format=4 uid="uid://bigtj6humk08d"]
 
-[ext_resource type="Script" path="res://rock_wall_crawl.gd" id="1"]
+[ext_resource type="Script" uid="uid://bxjxswoho2yua" path="res://rock_wall_crawl.gd" id="1"]
 [ext_resource type="TileSet" uid="uid://d35udrwp12mhf" path="res://rockwall_bg.tres" id="2"]
 [ext_resource type="PackedScene" uid="uid://hnhqtri3jwhy" path="res://rock.tscn" id="3"]
 

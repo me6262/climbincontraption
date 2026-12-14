@@ -1,6 +1,6 @@
-[gd_scene load_steps=16 format=4 uid="uid://c0xw6vv7wy5u8"]
+[gd_scene load_steps=16 format=3 uid="uid://c0xw6vv7wy5u8"]
 
-[ext_resource type="Script" path="res://player.gd" id="1"]
+[ext_resource type="Script" uid="uid://eq71y14cyta6" path="res://player.gd" id="1"]
 [ext_resource type="AudioStream" uid="uid://8ppoky8flafi" path="res://blooip.wav" id="2"]
 [ext_resource type="Theme" uid="uid://cposstirkcw2s" path="res://new_theme.tres" id="3"]
 [ext_resource type="Texture2D" uid="uid://c1lbn28halqju" path="res://body.png" id="4"]
@@ -62,7 +62,7 @@ panning_strength = 2.54
 
 [node name="CanvasLayer" type="CanvasLayer" parent="."]
 
-[node name="score" type="Label" parent="CanvasLayer" groups=["playerguy"]]
+[node name="score" type="Label" parent="CanvasLayer"]
 texture_filter = 1
 offset_left = 920.0
 offset_top = 76.0
@@ -112,7 +112,7 @@ scale = Vector2(0.51, 0.51)
 texture = SubResource("CanvasTexture_puvku")
 
 [node name="PointLight2D" type="PointLight2D" parent="." groups=["player"]]
-position = Vector2(0, -16)
+position = Vector2(-2, -15)
 color = Color(0, 0, 0, 1)
 energy = 2.07
 shadow_enabled = true
